@@ -5,8 +5,6 @@ VISTA is a cloud-based data engineering and analytics platform designed to proce
 
 ## Architecture
 
-![Architecture Diagram](docs/architecture/architecture_diagram.png)
-
 1. **Source**: Kaggle YouTube Trending Dataset (Parquet).
 2. **Raw Layer**: Amazon S3 bucket for initial data ingestion.
 3. **AWS Glue Crawlers & Data Catalog**: Automates schema discovery and metadata management.
@@ -21,7 +19,6 @@ VISTA is a cloud-based data engineering and analytics platform designed to proce
 ├── config/                  # Configuration files for Glue and AWS services
 ├── dashboards/              # Tableau dashboard files and screenshots
 ├── docs/                    # Project documentation and setup instructions
-│   └── architecture/        # Architecture diagrams
 ├── src/                     # Source code
 │   ├── etl/                 # AWS Glue PySpark scripts (raw->silver, silver->gold)
 │   └── sql/                 # Amazon Athena SQL queries
